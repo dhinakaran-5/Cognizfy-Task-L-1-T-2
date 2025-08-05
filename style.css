@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.Maincontainer{
+    background-color: aquamarine;
+    height: 150vh;
+    width: 100vw;
+    padding: 10px;
+}
+.head{
+    color: brown;
+}
+.Color-change-container{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+
+}
+button{
+    color: #ffff;
+    background-color: blue;
+    padding: 15px;
+    border: none;
+    font-family: Roboto;
+    font-weight: bold;
+    border-radius:10px;
+    box-shadow: wheat 1px 1px ;
+}
+.button:hover{
+    color: transparent;
+}
+.calculator-container{
+        width: 80%;
+        margin: auto;
+    
+    
+    text-align: center;
+    height: 500px;
+    background-color: antiquewhite;
+    padding-top: 10px;
+
+
+}
+.calculator-container input{
+    height: 50px;
+    width: 30%;
+    border-radius: 5px;
+}
+.plus{
+    font-size: 60px;
+    font-weight: bold;
+}
+.operators{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 70%;
+    margin: auto;
+    margin-top: 100px;
+    
+}
+.resultcontainer{
+    margin-top: 100px;
+}
+.resultcontainer p{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#warn{
+    color: red;
+    font-family: roboto;
+    font-weight: 700;
+}
+.addbtn{
+    margin-top: 10px;
+}

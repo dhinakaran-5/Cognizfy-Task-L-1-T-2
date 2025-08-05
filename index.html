@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level-1 Task-2</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="Maincontainer">
+        <section>
+            <div class="Color-change-container">
+                <button id="btnclr">Change The Color</button>
+
+            </div>
+            
+        </section>
+        <section>
+          <div class="calculator-container">
+            <div>
+            <h1>Calculator</h1>
+            <input type="number" id="first" placeholder="First number" required>
+            <input type="number" id="second" placeholder="Second number" required>
+            <p id="warn"></p>
+            </div>
+            <div class="operators">
+              <button class="addbtn" onclick="add()">Add</button>
+              <button class="addbtn" onclick="sub()">Sub</button>
+              <button class="addbtn" onclick="mul()">Multiply</button>
+              <button class="addbtn" onclick="div()">Divide</button>
+              <button class="addbtn" onclick="rem()">Remainder</button>
+            </div>
+            <div class="resultcontainer">
+
+              <p id="result"></p>
+
+            </div>
+          </div>
+
+        </section>
+
+
+
+
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
